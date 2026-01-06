@@ -1,0 +1,11 @@
+export const getTestController = (req,res) => {
+    try{
+        res.status(200).send({
+            success:true,
+            message:"Test Controller Working fine",
+        });
+
+    } catch (error) {
+        console.log(error)
+    }
+};
